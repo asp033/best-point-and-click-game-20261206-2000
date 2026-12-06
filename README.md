@@ -1,8 +1,10 @@
 # 灯塔守夜人 · The Lighthouse Keeper's Last Night
 
-![competition](https://img.shields.io/badge/competition-best--point--and--click--game--20261206--2000-blue)
-![prize](https://img.shields.io/badge/prize-%24100%20top%2050-green)
-![status](https://img.shields.io/badge/status-complete-brightgreen)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/asp033/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/asp033/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+参赛作品：[best-point-and-click-game-20261206-2000](https://make.fun/bounty/best-point-and-click-game-20261206-2000)（make.fun 赏金赛，奖金 $100，前 50 名分奖）。
 
 一款原创单场景点击冒险游戏：黄昏海边，雾墙正从西边压过来，灯塔必须在雾到之前亮起来。你是年轻的点灯人，守夜人老莫在小屋门口等你。
 
